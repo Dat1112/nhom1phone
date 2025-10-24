@@ -7,6 +7,9 @@ import authRoutes from "./routes/auth.js";
 import productRoutes from "./routes/productRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
 import staffRoutes from "./routes/staffRoutes.js";
+import brandRoutes from "./routes/brandRoutes.js";
+import supplierRoutes from "./routes/supplierRoutes.js";
+import importRoutes from "./routes/importRoutes.js";
 
 
 
@@ -24,6 +27,10 @@ app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/orders", orderRoutes);
 app.use("/api/staff", staffRoutes);
+app.use("/api/brands", brandRoutes);
+app.use("/api/suppliers", supplierRoutes);
+app.use("/api/imports", importRoutes);
+
 
 const port = process.env.PORT || 8080;
 app.listen(port, () => console.log(`Listening on port ${port}...`));

@@ -13,18 +13,29 @@ const Sidebar = () => {
       <h2 className="text-xl font-bold mb-6">Admin Panel</h2>
       <ul className="space-y-3">
         <li>
-          <Link to="/" className="hover:text-yellow-300">Dashboard</Link>
+          <Link to="/admin" className="hover:text-yellow-300">Dashboard</Link>
         </li>
         <li>
-          <Link to="/products" className="hover:text-yellow-300">Quản lý sản phẩm</Link>
+          <Link to="/admin/products" className="hover:text-yellow-300">Quản lý sản phẩm</Link>
         </li>
         <li>
-          <Link to="/staff" className="hover:text-yellow-300">Quản lý nhân viên</Link>
+          <Link to="/admin/staff" className="hover:text-yellow-300">Quản lý nhân viên</Link>
         </li>
         <li>
           <Link to="/admin/orders" className="hover:text-yellow-300">Quản lý đơn hàng</Link>
         </li>
-        {/* Thêm các link khác nếu cần */}
+        <li>
+          <Link to="/admin/imports" className="hover:text-yellow-300">Nhập hàng</Link>
+        </li>
+        <li>
+          <Link to="/admin/categories" className="hover:text-yellow-300">Danh mục</Link>
+        </li>
+        <li>
+          <Link to="/admin/brands" className="hover:text-yellow-300">Hãng</Link>
+        </li>
+        <li>
+          <Link to="/admin/suppliers" className="hover:text-yellow-300">Nhà cung cấp</Link>
+        </li>
         <li>
           <button
             onClick={handleLogout}
@@ -39,3 +50,4 @@ const Sidebar = () => {
 };
 
 export default Sidebar;
+
